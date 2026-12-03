@@ -1,0 +1,11 @@
+house_jabodetabek.csv
+analisis_rumah_lampiran.py
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.vscode/
+*.docx
+*.pdf
+*.zip
